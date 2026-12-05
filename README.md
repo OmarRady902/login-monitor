@@ -312,9 +312,3 @@ login-monitor/
 ## 12. Tools
 
 VirtualBox with Ubuntu Server, Nginx, Docker, minikube and kubectl, PostgreSQL, Python and Flask, Git and GitHub, Visual Studio Code. All are free of charge.
-
----
-
-## 13. Use of AI Tools
-
-AI assistants were used to help write and debug code and configuration, in line with university policy. Every team member is expected to be able to explain the submitted work.
